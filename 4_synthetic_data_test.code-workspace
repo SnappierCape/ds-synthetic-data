@@ -1,0 +1,50 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        // 1. General Rulers
+        "editor.rulers": [
+            72,
+            79
+        ],
+        // 2. Format on Save for both Files and Notebooks
+        "editor.formatOnSave": false,
+        "notebook.formatOnSave.enabled": false,
+        // 3. Python Specific (for .py files)
+        "[python]": {
+            "editor.defaultFormatter": "charliermarsh.ruff",
+            "editor.rulers": [
+                72,
+                79
+            ],
+            "editor.codeActionsOnSave": {
+                "source.fixAll": "explicit",
+                "source.organizeImports": "explicit"
+            }
+        },
+        // 4. Notebook Specific (for .ipynb cells)
+        "[jupyter-notebook]": {
+            "editor.defaultFormatter": "charliermarsh.ruff",
+            "editor.rulers": [
+                72,
+                79
+            ],
+            "notebook.codeActionsOnSave": {
+                "notebook.source.fixAll": "explicit",
+                "notebook.source.organizeImports": "explicit"
+            }
+        },
+        // 5. Venv Settings (tell VSCode to look for python interpreters in subfolders too)
+        "python.venvFolders": [
+            ".venv",
+            "venv",
+            "env"
+        ],
+        "python.analysis.extraPaths": [
+            "./**/.venv"
+        ]
+    }
+}
